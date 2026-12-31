@@ -55,12 +55,16 @@
       "destination": "/trian20thang11.html"
     },
     {
-      "source": "/vinhung-huukiem-2011",
-      "destination": "/vinhung-huukiem-2011.html"
+      "source": "/nha-bao-nguyen-phe-kenyphe",
+      "destination": "/nha-bao-nguyen-phe-kenyphe.html"
     },
     {
-      "source": "/vinhung2011",
-      "destination": "/vinhung-huukiem-2011.html"
+      "source": "/nhabaonguyenphe",
+      "destination": "/nha-bao-nguyen-phe-kenyphe.html"
+    },
+    {
+      "source": "/kenyphe",
+      "destination": "/nha-bao-nguyen-phe-kenyphe.html"
     }
   ]
 }
